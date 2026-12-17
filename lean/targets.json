@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010133-A9EB-ExactThresholdForFourIntegerPairwiseSums",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "6708a4d7c248f7664b3208632f7f9ac378f3a1914438866f8f23b24a96cb87ac",
+      "source": {
+        "revision": "301f11abbe5b5c26a2df327fbd24f5b0a8987385",
+        "path": "README.md",
+        "sha256": "2d23ba4ee0887078bbc93957247f02e6fbc85199704047d76d0753338dea2bcc",
+        "authors": [
+          "Wouter van Doorn"
+        ],
+        "locator": "van Doorn, arXiv:2605.00040v1, Section 4, page 4, Theorem 3.",
+        "prior_credit": "Choi, Erdős and Szemerédi proved a constant upper bound. Wouter van Doorn identified the optimal excess for the stated range."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $N\\ge 2$, the exact threshold for pairwise sums of four distinct integers is $g_4(N)=3$.",
+          "title": "Erdős Problem 866 on the exact threshold for four integers",
+          "value": "This gives the least excess over half the interval that forces all six sums of four distinct integer witnesses."
+        },
+        "zh": {
+          "statement": "对每个整数 $N\\ge 2$，容纳四个互异整数全部两两和的精确阈值为 $g_4(N)=3$。",
+          "title": "埃尔德什第 866 题中四个整数的两两和的精确阈值",
+          "value": "这给出了容纳四个互异整数的全部六个两两和所需的最小超额。"
+        }
+      }
+    }
+  }
 }
